@@ -1913,11 +1913,6 @@ W = angled&lt;p&gt;
 </net>
 <net name="!CE" class="0">
 <segment>
-<pinref part="IC2" gate="A" pin="!CE"/>
-<wire x1="48.26" y1="-30.48" x2="40.64" y2="-30.48" width="0.1524" layer="91"/>
-<label x="40.64" y="-30.48" size="1.27" layer="95" ratio="10" rot="R180" xref="yes"/>
-</segment>
-<segment>
 <pinref part="IC3" gate="A" pin="!CE/CE2"/>
 <wire x1="48.26" y1="-86.36" x2="43.18" y2="-86.36" width="0.1524" layer="91"/>
 <label x="43.18" y="-86.36" size="1.27" layer="95" ratio="10" rot="R180" xref="yes"/>
@@ -1938,6 +1933,11 @@ W = angled&lt;p&gt;
 <pinref part="IC1" gate="A" pin="!OE"/>
 <wire x1="50.8" y1="20.32" x2="40.64" y2="20.32" width="0.1524" layer="91"/>
 <label x="40.64" y="20.32" size="1.27" layer="95" ratio="10" rot="R180" xref="yes"/>
+</segment>
+<segment>
+<pinref part="IC2" gate="A" pin="!CE"/>
+<wire x1="48.26" y1="-30.48" x2="40.64" y2="-30.48" width="0.1524" layer="91"/>
+<label x="40.64" y="-30.48" size="1.27" layer="95" ratio="10" rot="R180" xref="yes"/>
 </segment>
 </net>
 <net name="A0" class="0">

@@ -2759,13 +2759,13 @@ design rules under a new name.</description>
 </pass>
 </autorouter>
 <elements>
-<element name="IC1" library="memory-hitachi-jlb" package="DIL28-6" value="HN61256" x="0" y="17.78" smashed="yes" rot="R270">
-<attribute name="NAME" x="0" y="32.385" size="0.8128" layer="25" font="vector" ratio="10" align="bottom-center"/>
-<attribute name="VALUE" x="0" y="0.3302" size="0.8128" layer="27" font="vector" ratio="10" align="bottom-center"/>
+<element name="HDR1" library="memory-hitachi-jlb" package="DIL28-6" value="HN61256" x="0" y="17.78" smashed="yes" rot="R270">
+<attribute name="NAME" x="3.81" y="1.27" size="0.8128" layer="25" font="vector" ratio="10" align="bottom-center"/>
+<attribute name="VALUE" x="3.81" y="0.3302" size="0.8128" layer="27" font="vector" ratio="10" align="bottom-center"/>
 </element>
 <element name="IC2" library="memory-sst" package="VSOP32" value="SST39SF040AWH" x="0" y="7.62" smashed="yes" rot="MR270">
 <attribute name="NAME" x="-4.318" y="14.224" size="0.8128" layer="26" font="vector" ratio="10" rot="MR270" align="bottom-center"/>
-<attribute name="VALUE" x="0.508" y="13.208" size="0.8128" layer="28" font="vector" ratio="10" rot="MR270" align="bottom-center"/>
+<attribute name="VALUE" x="4.953" y="8.128" size="0.8128" layer="28" font="vector" ratio="10" rot="MR270" align="bottom-center"/>
 </element>
 <element name="SJ1" library="jumper-jlb" package="SJ" value="" x="6.6675" y="3.81" smashed="yes" rot="R180">
 <attribute name="VALUE" x="6.2674" y="3.81" size="0.02" layer="27" rot="R180"/>
@@ -2821,11 +2821,11 @@ design rules under a new name.</description>
 <attribute name="NAME" x="0.635" y="28.2575" size="0.8128" layer="26" font="vector" ratio="10" rot="MR0"/>
 <attribute name="VALUE" x="4.7625" y="21.9075" size="0.8128" layer="28" font="vector" ratio="10" rot="MR0"/>
 </element>
-<element name="CS*" library="jumper-jlb" package="SJ" value="" x="-5.08" y="26.67" smashed="yes" rot="R90">
+<element name="!CS*" library="jumper-jlb" package="SJ" value="" x="-5.08" y="26.67" smashed="yes" rot="R90">
 <attribute name="NAME" x="-6.0325" y="23.8125" size="0.8128" layer="25" font="vector" ratio="10"/>
 <attribute name="VALUE" x="-5.08" y="27.0701" size="0.02" layer="27" rot="R90"/>
 </element>
-<element name="CE*" library="jumper-jlb" package="SJ" value="" x="-2.54" y="26.67" smashed="yes" rot="R90">
+<element name="!CE*" library="jumper-jlb" package="SJ" value="" x="-2.54" y="26.67" smashed="yes" rot="R90">
 <attribute name="NAME" x="-3.4925" y="23.8125" size="0.8128" layer="25" font="vector" ratio="10"/>
 <attribute name="VALUE" x="-2.54" y="27.0701" size="0.02" layer="27" rot="R90"/>
 </element>
@@ -2856,7 +2856,7 @@ design rules under a new name.</description>
 </elements>
 <signals>
 <signal name="VCC">
-<contactref element="IC1" pad="28"/>
+<contactref element="HDR1" pad="28"/>
 <contactref element="IC2" pad="8"/>
 <contactref element="SV1" pad="7"/>
 <contactref element="R1" pad="2"/>
@@ -2906,7 +2906,7 @@ design rules under a new name.</description>
 <wire x1="-6.50875" y1="30.495" x2="-5.08" y2="30.495" width="0.3048" layer="16"/>
 </signal>
 <signal name="GND">
-<contactref element="IC1" pad="14"/>
+<contactref element="HDR1" pad="14"/>
 <contactref element="IC2" pad="24"/>
 <contactref element="SV1" pad="1"/>
 <polygon width="0.1524" layer="1">
@@ -2932,8 +2932,8 @@ design rules under a new name.</description>
 <contactref element="C1" pad="2"/>
 <contactref element="C2" pad="2"/>
 <contactref element="IC3" pad="7"/>
-<contactref element="CE*" pad="1"/>
-<contactref element="CS*" pad="1"/>
+<contactref element="!CE*" pad="1"/>
+<contactref element="!CS*" pad="1"/>
 <via x="-3.4925" y="19.05" extent="1-16" drill="0.3048"/>
 <contactref element="GND/!OE" pad="3"/>
 <contactref element="GND/!CE" pad="3"/>
@@ -2943,28 +2943,28 @@ design rules under a new name.</description>
 <contactref element="IC3" pad="13"/>
 </signal>
 <signal name="A0">
-<contactref element="IC1" pad="10"/>
+<contactref element="HDR1" pad="10"/>
 <contactref element="IC2" pad="20"/>
 <wire x1="2.25" y1="1.2975" x2="2.25" y2="4.4175" width="0.1524" layer="16"/>
 <wire x1="2.25" y1="4.4175" x2="-4.7625" y2="11.43" width="0.1524" layer="16"/>
 <wire x1="-4.7625" y1="11.43" x2="-7.62" y2="11.43" width="0.1524" layer="16"/>
 </signal>
 <signal name="A1">
-<contactref element="IC1" pad="9"/>
+<contactref element="HDR1" pad="9"/>
 <contactref element="IC2" pad="19"/>
 <wire x1="2.75" y1="1.2975" x2="2.75" y2="4.5525" width="0.1524" layer="16"/>
 <wire x1="2.75" y1="4.5525" x2="-6.6675" y2="13.97" width="0.1524" layer="16"/>
 <wire x1="-6.6675" y1="13.97" x2="-7.62" y2="13.97" width="0.1524" layer="16"/>
 </signal>
 <signal name="A2">
-<contactref element="IC1" pad="8"/>
+<contactref element="HDR1" pad="8"/>
 <contactref element="IC2" pad="18"/>
 <wire x1="3.25" y1="1.2975" x2="3.25" y2="4.6875" width="0.1524" layer="16"/>
 <wire x1="3.25" y1="4.6875" x2="-7.62" y2="15.5575" width="0.1524" layer="16"/>
 <wire x1="-7.62" y1="15.5575" x2="-7.62" y2="16.51" width="0.1524" layer="16"/>
 </signal>
 <signal name="A3">
-<contactref element="IC1" pad="7"/>
+<contactref element="HDR1" pad="7"/>
 <contactref element="IC2" pad="17"/>
 <wire x1="3.75" y1="1.2975" x2="3.75" y2="4.8225" width="0.1524" layer="16"/>
 <wire x1="3.75" y1="4.8225" x2="-6.6675" y2="15.24" width="0.1524" layer="16"/>
@@ -2972,7 +2972,7 @@ design rules under a new name.</description>
 <wire x1="-6.6675" y1="18.0975" x2="-7.62" y2="19.05" width="0.1524" layer="16"/>
 </signal>
 <signal name="A4">
-<contactref element="IC1" pad="6"/>
+<contactref element="HDR1" pad="6"/>
 <contactref element="IC2" pad="16"/>
 <via x="4.445" y="15.5575" extent="1-16" drill="0.3048"/>
 <wire x1="-3.4925" y1="15.5575" x2="4.445" y2="15.5575" width="0.1524" layer="1"/>
@@ -2987,7 +2987,7 @@ design rules under a new name.</description>
 <wire x1="4.445" y1="15.24" x2="4.445" y2="15.5575" width="0.1524" layer="16"/>
 </signal>
 <signal name="A5">
-<contactref element="IC1" pad="5"/>
+<contactref element="HDR1" pad="5"/>
 <contactref element="IC2" pad="15"/>
 <wire x1="3.25" y1="14.93" x2="3.25" y2="15.6325" width="0.1524" layer="16"/>
 <wire x1="3.25" y1="15.6325" x2="6.35" y2="18.7325" width="0.1524" layer="16"/>
@@ -2997,7 +2997,7 @@ design rules under a new name.</description>
 <wire x1="6.35" y1="23.8125" x2="6.35" y2="18.7325" width="0.1524" layer="16"/>
 </signal>
 <signal name="A6">
-<contactref element="IC1" pad="4"/>
+<contactref element="HDR1" pad="4"/>
 <contactref element="IC2" pad="14"/>
 <wire x1="2.75" y1="14.93" x2="2.75" y2="15.7675" width="0.1524" layer="16"/>
 <wire x1="2.75" y1="15.7675" x2="5.715" y2="18.7325" width="0.1524" layer="16"/>
@@ -3010,7 +3010,7 @@ design rules under a new name.</description>
 <wire x1="0" y1="26.67" x2="5.3975" y2="26.67" width="0.1524" layer="1"/>
 </signal>
 <signal name="A7">
-<contactref element="IC1" pad="3"/>
+<contactref element="HDR1" pad="3"/>
 <contactref element="IC2" pad="13"/>
 <wire x1="2.25" y1="14.93" x2="2.25" y2="15.9025" width="0.1524" layer="16"/>
 <wire x1="2.25" y1="15.9025" x2="5.08" y2="18.7325" width="0.1524" layer="16"/>
@@ -3020,7 +3020,7 @@ design rules under a new name.</description>
 <wire x1="5.08" y1="28.8925" x2="5.08" y2="18.7325" width="0.1524" layer="16"/>
 </signal>
 <signal name="A8">
-<contactref element="IC1" pad="25"/>
+<contactref element="HDR1" pad="25"/>
 <contactref element="IC2" pad="3"/>
 <wire x1="-2.75" y1="16.6175" x2="-0.635" y2="18.7325" width="0.1524" layer="16"/>
 <wire x1="-2.75" y1="14.93" x2="-2.75" y2="16.6175" width="0.1524" layer="16"/>
@@ -3031,7 +3031,7 @@ design rules under a new name.</description>
 <wire x1="-0.635" y1="25.0825" x2="-0.635" y2="18.7325" width="0.1524" layer="16"/>
 </signal>
 <signal name="A9">
-<contactref element="IC1" pad="24"/>
+<contactref element="HDR1" pad="24"/>
 <contactref element="IC2" pad="2"/>
 <wire x1="-1.27" y1="18.7325" x2="-1.27" y2="19.685" width="0.1524" layer="16"/>
 <wire x1="-3.25" y1="16.7525" x2="-1.27" y2="18.7325" width="0.1524" layer="16"/>
@@ -3042,7 +3042,7 @@ design rules under a new name.</description>
 <via x="-1.27" y="19.685" extent="1-16" drill="0.3048"/>
 </signal>
 <signal name="A10">
-<contactref element="IC1" pad="21"/>
+<contactref element="HDR1" pad="21"/>
 <contactref element="IC2" pad="31"/>
 <wire x1="-3.25" y1="1.2975" x2="-3.25" y2="2.13875" width="0.1524" layer="16"/>
 <wire x1="-3.25" y1="2.13875" x2="-3.4925" y2="2.38125" width="0.1524" layer="16"/>
@@ -3053,7 +3053,7 @@ design rules under a new name.</description>
 <wire x1="7.62" y1="15.5575" x2="7.62" y2="16.51" width="0.1524" layer="1"/>
 </signal>
 <signal name="A11">
-<contactref element="IC1" pad="20"/>
+<contactref element="HDR1" pad="20"/>
 <contactref element="IC2" pad="1"/>
 <wire x1="-3.75" y1="14.93" x2="-3.75" y2="14.2275" width="0.1524" layer="16"/>
 <wire x1="-3.75" y1="14.2275" x2="-2.54" y2="13.0175" width="0.1524" layer="16"/>
@@ -3061,7 +3061,7 @@ design rules under a new name.</description>
 <wire x1="6.6675" y1="13.0175" x2="7.62" y2="13.97" width="0.1524" layer="16"/>
 </signal>
 <signal name="A12">
-<contactref element="IC1" pad="23"/>
+<contactref element="HDR1" pad="23"/>
 <contactref element="IC2" pad="12"/>
 <wire x1="1.75" y1="14.93" x2="1.75" y2="16.0375" width="0.1524" layer="16"/>
 <wire x1="1.75" y1="16.0375" x2="4.445" y2="18.7325" width="0.1524" layer="16"/>
@@ -3071,7 +3071,7 @@ design rules under a new name.</description>
 <wire x1="4.7625" y1="21.59" x2="7.62" y2="21.59" width="0.1524" layer="1"/>
 </signal>
 <signal name="A13">
-<contactref element="IC1" pad="2"/>
+<contactref element="HDR1" pad="2"/>
 <contactref element="IC2" pad="4"/>
 <wire x1="-2.25" y1="14.93" x2="-2.25" y2="16.4825" width="0.1524" layer="16"/>
 <wire x1="-2.25" y1="16.4825" x2="0" y2="18.7325" width="0.1524" layer="16"/>
@@ -3082,7 +3082,7 @@ design rules under a new name.</description>
 <wire x1="0" y1="30.1625" x2="0" y2="18.7325" width="0.1524" layer="16"/>
 </signal>
 <signal name="A14">
-<contactref element="IC1" pad="27"/>
+<contactref element="HDR1" pad="27"/>
 <contactref element="IC2" pad="5"/>
 <wire x1="-1.75" y1="16.3475" x2="0.635" y2="18.7325" width="0.1524" layer="16"/>
 <wire x1="-1.75" y1="14.93" x2="-1.75" y2="16.3475" width="0.1524" layer="16"/>
@@ -3159,21 +3159,21 @@ design rules under a new name.</description>
 <wire x1="3.4925" y1="32.7175" x2="2.54" y2="33.67" width="0.1524" layer="16"/>
 </signal>
 <signal name="D0">
-<contactref element="IC1" pad="11"/>
+<contactref element="HDR1" pad="11"/>
 <contactref element="IC2" pad="21"/>
 <wire x1="1.75" y1="1.2975" x2="1.75" y2="4.2825" width="0.1524" layer="16"/>
 <wire x1="1.75" y1="4.2825" x2="-2.8575" y2="8.89" width="0.1524" layer="16"/>
 <wire x1="-2.8575" y1="8.89" x2="-7.62" y2="8.89" width="0.1524" layer="16"/>
 </signal>
 <signal name="D1">
-<contactref element="IC1" pad="12"/>
+<contactref element="HDR1" pad="12"/>
 <contactref element="IC2" pad="22"/>
 <wire x1="1.25" y1="1.2975" x2="1.25" y2="4.1475" width="0.1524" layer="16"/>
 <wire x1="1.25" y1="4.1475" x2="-0.9525" y2="6.35" width="0.1524" layer="16"/>
 <wire x1="-0.9525" y1="6.35" x2="-7.62" y2="6.35" width="0.1524" layer="16"/>
 </signal>
 <signal name="D2">
-<contactref element="IC1" pad="13"/>
+<contactref element="HDR1" pad="13"/>
 <contactref element="IC2" pad="23"/>
 <wire x1="0.75" y1="1.2975" x2="0.75" y2="4.0125" width="0.1524" layer="16"/>
 <wire x1="0.75" y1="4.0125" x2="-0.9525" y2="5.715" width="0.1524" layer="16"/>
@@ -3181,7 +3181,7 @@ design rules under a new name.</description>
 <wire x1="-5.715" y1="5.715" x2="-7.62" y2="3.81" width="0.1524" layer="16"/>
 </signal>
 <signal name="D3">
-<contactref element="IC1" pad="15"/>
+<contactref element="HDR1" pad="15"/>
 <contactref element="IC2" pad="25"/>
 <wire x1="-0.25" y1="1.2975" x2="-0.25" y2="2.29" width="0.1524" layer="16"/>
 <wire x1="-0.25" y1="2.29" x2="0" y2="2.54" width="0.1524" layer="16"/>
@@ -3190,7 +3190,7 @@ design rules under a new name.</description>
 <wire x1="6.35" y1="2.54" x2="7.62" y2="1.27" width="0.1524" layer="1"/>
 </signal>
 <signal name="D4">
-<contactref element="IC1" pad="16"/>
+<contactref element="HDR1" pad="16"/>
 <contactref element="SJ1" pad="2"/>
 <contactref element="SJ1" pad="1"/>
 <contactref element="IC2" pad="26"/>
@@ -3203,7 +3203,7 @@ design rules under a new name.</description>
 <wire x1="7.4295" y1="3.81" x2="7.62" y2="3.81" width="0.1524" layer="1"/>
 </signal>
 <signal name="D5">
-<contactref element="IC1" pad="17"/>
+<contactref element="HDR1" pad="17"/>
 <contactref element="SJ2" pad="2"/>
 <contactref element="SJ2" pad="1"/>
 <contactref element="IC2" pad="27"/>
@@ -3216,7 +3216,7 @@ design rules under a new name.</description>
 <wire x1="7.4295" y1="6.35" x2="7.62" y2="6.35" width="0.1524" layer="1"/>
 </signal>
 <signal name="D6">
-<contactref element="IC1" pad="18"/>
+<contactref element="HDR1" pad="18"/>
 <contactref element="SJ3" pad="2"/>
 <contactref element="SJ3" pad="1"/>
 <contactref element="IC2" pad="28"/>
@@ -3229,7 +3229,7 @@ design rules under a new name.</description>
 <wire x1="7.4295" y1="8.89" x2="7.62" y2="8.89" width="0.1524" layer="1"/>
 </signal>
 <signal name="D7">
-<contactref element="IC1" pad="19"/>
+<contactref element="HDR1" pad="19"/>
 <contactref element="SJ4" pad="2"/>
 <contactref element="SJ4" pad="1"/>
 <contactref element="IC2" pad="29"/>
@@ -3243,12 +3243,12 @@ design rules under a new name.</description>
 </signal>
 <signal name="N$1">
 <contactref element="64KBX4" pad="2"/>
-<contactref element="IC1" pad="1"/>
+<contactref element="HDR1" pad="1"/>
 <wire x1="-7.4295" y1="34.29" x2="-6.985" y2="34.29" width="0.1524" layer="1"/>
 <wire x1="-7.4295" y1="34.29" x2="-7.62" y2="34.29" width="0.1524" layer="1"/>
 </signal>
 <signal name="CS*">
-<contactref element="IC1" pad="26"/>
+<contactref element="HDR1" pad="26"/>
 <wire x1="7.62" y1="29.21" x2="6.985" y2="29.845" width="0.1524" layer="1"/>
 <wire x1="6.985" y1="29.845" x2="-5.3975" y2="29.845" width="0.1524" layer="1"/>
 <via x="-5.3975" y="29.845" extent="1-16" drill="0.3048"/>
@@ -3260,7 +3260,7 @@ design rules under a new name.</description>
 <wire x1="-5.7825" y1="25.277" x2="-5.3975" y2="24.892" width="0.1524" layer="16"/>
 </signal>
 <signal name="CE*">
-<contactref element="IC1" pad="22"/>
+<contactref element="HDR1" pad="22"/>
 <via x="-2.8575" y="22.86" extent="1-16" drill="0.3048"/>
 <wire x1="7.62" y1="19.05" x2="-2.54" y2="19.05" width="0.1524" layer="1"/>
 <contactref element="IC3" pad="4"/>
@@ -3316,7 +3316,7 @@ design rules under a new name.</description>
 <wire x1="-4.7625" y1="10.16" x2="-5.3975" y2="10.16" width="0.1524" layer="1"/>
 </signal>
 <signal name="N$7">
-<contactref element="CS*" pad="2"/>
+<contactref element="!CS*" pad="2"/>
 <contactref element="IC3" pad="2"/>
 <contactref element="R6" pad="1"/>
 <wire x1="-4.445" y1="29.195" x2="-5.1325" y2="28.5075" width="0.1524" layer="16"/>
@@ -3328,7 +3328,7 @@ design rules under a new name.</description>
 <wire x1="-5.1325" y1="28.2575" x2="-5.1325" y2="27.6225" width="0.1524" layer="16"/>
 </signal>
 <signal name="N$8">
-<contactref element="CE*" pad="2"/>
+<contactref element="!CE*" pad="2"/>
 <contactref element="IC3" pad="5"/>
 <contactref element="R7" pad="1"/>
 <wire x1="-3.175" y1="29.195" x2="-3.1825" y2="29.1875" width="0.1524" layer="16"/>
